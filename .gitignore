@@ -1,0 +1,15 @@
+node_modules
+.DS_Store
+.vscode
+.pnp.*
+/dashboard
+/graphics
+/extension
+/shared/dist
+
+# NodeCG
+/cfg
+/bundles
+/assets
+/db
+/logs

@@ -1,0 +1,62 @@
+{
+	"name": "clubwho-template-bundle",
+	"version": "1.0.0",
+	"nodecg": {
+		"compatibleRange": ">=2.1.8",
+		"dashboardPanels": [
+			{
+				"name": "exampleDashboard",
+				"title": "Example Dashboard",
+				"width": 3,
+				"headerColor": "#00b677",
+				"file": "example.html"
+			}
+		],
+		"graphics": [
+			{
+				"file": "example.html",
+				"width": 1920,
+				"height": 1080
+			}
+		],
+		"assetCategories": [
+			{
+				"name": "exampleAsset",
+				"title": "Example Asset",
+				"allowedTypes": [
+					"jpg",
+					"jpeg",
+					"gif",
+					"png",
+					"svg",
+					"webp"
+				]
+			}
+		]
+	},
+	"scripts": {
+		"build": "pnpm run \"/^build:.*/\"",
+		"build:browser": "vite build",
+		"build:extensions": "tsc -p tsconfig.extension.json",
+		"lint": "biome check",
+		"lint:fix": "biome check --write",
+		"start": "nodecg start",
+		"watch": "pnpm run \"/^watch:.*/\"",
+		"watch:browser": "vite",
+		"watch:extensions": "tsc -p tsconfig.extension.json -w"
+	},
+	"license": "MIT",
+	"dependencies": {
+		"@nodecg/react-hooks": "^1.0.3",
+		"@vitejs/plugin-react": "^5.0.4",
+		"nodecg": "^2.6.1",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
+		"typescript": "^5.9.3",
+		"vite": "^7.1.10",
+		"vite-plugin-nodecg": "^2.1.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.6"
+	}
+}
