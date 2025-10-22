@@ -14,11 +14,6 @@
 		"importHelpers": true,
 		"module": "ES2022",
 		"baseUrl": "./src/",
-		"paths": {
-			"@asm-graphics/*": ["extension/*"],
-			"@asm-graphics/types": ["types"],
-			"@asm-graphics/types/*": ["types/*"]
-		},
 		"forceConsistentCasingInFileNames": true,
 		"resolveJsonModule": true,
 		"types": ["react", "node"]
